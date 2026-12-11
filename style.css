@@ -1,0 +1,134 @@
+/*universal selector*/
+*{
+background-color: bisque;
+font-family: 'courier new', 'courier','monospace';
+/*text-align: center;*/
+}
+/*Element selector*/
+
+
+p{
+    color: green;
+
+}
+a{
+    color:brown;
+}
+/*class selector*/
+
+.about-para{
+    color:rebeccapurple
+}
+
+/*id selector*/
+#heading {
+     color: blueviolet;
+}
+/*element style*/
+text-decoration :more 
+/*Group selector*/
+h2, p, a {
+      font-size: 14px;
+  }
+p{
+    color:blue;
+
+}
+footer p{
+    font-size: 14px;
+    color:red
+}
+
+div p {
+    color:black
+
+}
+.box-model{
+    /*first parameter i.e. 20px is for top and bottom and 2nd parameter i.e. 80 px is for left and right
+    padding*/
+    padding: 20px 80px;
+    border: 1px solid black;
+    margin: 20px;
+    width: 300px;
+}
+span{
+    /*INline never accepts height and width*/
+    border:1px solid black;
+    height: 50px;
+    width:400px;
+    padding: 20px 80px;
+    margin: 20px;
+    display: block;
+}
+span-containter{
+    margin: 40px 0px;
+    display: incline-block;
+    height: 50px;
+    width: 30px;
+}
+button{
+    height:50px;
+    width:200px;
+}
+button-div{
+    margin-top: 100px;
+    display:none;
+    /*display:none*/
+}
+header{
+    position:fixed;
+    width:100%;
+    border-bottom: 2px solid black;
+    top: 0;
+    /* prevents the table from overlapping the the heading */
+    z-index: 9;
+}
+
+footer{
+    position:fixed;
+    width:100%;
+    border-top: 2px solid black;
+    bottom: 0;
+}
+
+.sticky-container{
+    width: 100%;
+    border:2px solid black;
+    position: sticky;
+    top: 0;
+    z-index: 9;
+
+}
+
+.bg-properties{
+    height: 200px;
+    width: 100%;
+    border: 1px solid black;
+    background-image: url(url(../../Downloads/_.jpeg));
+    /* repeat-x se vo x-axis mai rep[eat hogi repeat-y se vo y-axis mai repeat hogi and no repeat mai kahi 
+    repeat nhi hogi */
+    background-repeat: no-repeat;
+    background-position: top;
+    /* background-size: auto; */
+}
+
+@media screen and (max-width: 768px) {
+      video{
+        width:200px;
+      }
+
+    
+}
+@media screen and (min-width:769px) and (max-width:1023px) {
+      video{
+        width:500px;
+      }
+    
+}
+@media screen and (min-width:1024px{
+    
+}
+p{
+    color:var(--primary-color);
+    
+}

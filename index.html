@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+     <head>
+          <meta chatset="UTF-8">
+          <meta name="viewport" content="width-device-width, initial-scale=1.0">
+          <title>Web page</title>
+          <!--here the linking in href is for internal linking that is we
+          are linking the internal links-->
+          <link rel="stylesheet" href="style.css">
+          <link rel="stylesheet" href="commonstyle.css">
+          <link rel="stylesheet" href="style.css">
+          <script src="script.js" defer></script>
+          <style>
+               h2{color:rgba(255, 0, 136, 0.867)}
+          </style>
+     </head>
+    
+     <body>
+          <header>
+               <center>
+                    <h1 id="heading">This is my First Website</h1>
+                    <h2>Hello user</h2>
+               </center>
+          </header>
+          <br>
+          <!--incline css-->
+          <main>
+               <p style="text-decoration: morecolor: red">Hello user, provide some info</p>
+               <br>
+               <p>This is html program</p>
+               <p class="about-para" style="border: 2px dotted red">this is about us page</p>
+               <p class="about-para">this is about us content</p>
+               <!--here the linking in href is for external linking that is we
+               are linking the external links-->
+               <a href="https://www.wikipedia.org/" target="_self">view wikipedia</a>
+               <br>
+               <a href="https://www.wikipedia.org" target="_blank">view wikipedia</a>
+               <br>
+               <a href="/Employee detail from.html">Go to next slide</a>
+               <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="nature image" height="200" width="200">
+               <br>
+          </main>
+          <section>
+               <!--formatting tags-->
+               <b>This is bold text</b>
+               <br>
+          <i>This is italic text</i>
+          <br>
+          <strong>This is a strong text</strong>
+          <br>
+          <em>This is emphasized text</em>
+          <br>
+          <mark>This is marked text</mark>
+          <br>
+          <small>This is small text</small>
+          <br>
+          <u>this is underlined text</u>
+          <br>
+          <ins>This is inserted text</ins>
+          <br>
+          <del>This is deleted text</del>
+          <br>
+          <!--superscript and subscript-->
+          H<sub>2</sub>
+          <br>
+          X<sup>3</sup>
+          <br>
+          <br>
+          <div class="bg-properties"></div>
+          <h2>Unordered list</h2>
+          <ul>
+               <li>html</li>
+               <li>css</li>
+               <li>java script</li>
+          </ul>
+          <br>
+          <h2>Ordered list</h2>
+          <!--start variable always and only contains a number-->
+          <ol type="I" start="5">
+               <li>html</li>
+               <li>css</li>
+               <li>java script</li> 
+               <li>react</li>  
+          </ol>
+          <h2>Description list</h2>
+          <dl>
+               <dt>Html</dt>
+               <dd>This is hyper text markup language</dd>
+               <dt>Css</dt>
+               <dd>This is cascading style sheet</dd>
+               <dt>Javascript</dt>
+               <dd>This is a scripting language</dd>
+          </dl>
+          <h2>Nested list</h2>
+          <ul>
+               <li>Web development
+                   <ol>
+                    <li>Html</li>
+                    <li>Css</li>
+                    <li>Javascript</li>
+                   </ol>
+               </li>
+               <li>Backend
+                    <ol>
+                         <li>Node js</li>
+                         <li>Mongo DB</li>
+                         <li>SQL</li>
+                    </ol>
+               </li>
+          </ul>
+     </section>
+     <div class="sticky-container">
+          <p>This is a sticky container</p>
+          <p>This is another sticky element</p>
+     </div>
+          <p class="about-para">This is the web development class</p>
+          <!--centre tag-->
+          <center><b>This is my first web page</b></center>
+          <!--TABLE
+          1.<thead></thead>
+          2.<tbody></tbody>
+          3.<tfoot></tfoot-->
+     <section>
+          <table border="1">
+               <thead>
+                    <tr>
+                         <th>name</th>
+                         <th>roll no.</th>
+                         <th>location</th>
+                         <th>marks 1</th>
+                         <th>marks 2</th>
+                    </tr>
+               </thead>
+               <tbody>
+                    <tr>
+                         <td>Aditya</td>
+                         <td>05</td>
+                         <td>Mathura</td>
+                         <td colspan="2">100</td>
+                    </tr>
+                    <tr>
+                         <td>Arush</td>
+                         <td>19</td>
+                         <td>Jaipur</td>
+                         <td colspan="2">99</td>
+                         <td>97</td>
+                    </tr>
+                    <tr>
+                         <td>Anshika</td>
+                         <td>19</td>
+                         <td>Mathura</td>
+                         <td>96</td>
+                    </tr>
+                    <tr>
+                         <td>Shubhanshi</td>
+                         <td>19</td>
+                         <td>Dehradun</td>
+                         <td colspan="2">98</td>
+                    </tr>
+               </tbody>
+               <tfoot>
+                    <td>Pranav</td>
+                    <td>19</td>
+                    <td>Agra</td>
+                    <td>100</td>
+                    <td>100</td>
+               </tfoot>
+          </table>
+     </section>    
+
+     <section>
+          <h1>Registration form</h1>
+          <form>
+               <!--for and id helps to redirect to the placeholder by taping on the full name-->
+          <label for="name">Full Name: </label>
+          <input
+               type="text"
+               id="name"
+               name="Full name"
+               placeholder="Enter your name"
+               required
+          >
+          <br><br>
+          <label for="Email">Emaid ID</label>
+          <input
+               type="Email"
+               id="Email"
+               name="Email"
+               placeholder="Enter your email id"
+               required
+          >
+          <br><br>
+          <label for="Password">Password: </label>
+          <input
+               type="Password"
+               id="Password"
+               name="Password"
+               placeholder="Enter your Password"
+               required
+          >
+          <br><br>
+          <label for="Age">Age: </label>
+          <input
+               type="Number"
+               id="Age"
+               name="Age"
+               placeholder="Enter your Age"
+               min="18"
+               max="70"
+               required
+          >
+          <br><br>
+          <label>Gender: </label>
+          <br>
+          <input
+               type="radio"
+               id="Male"
+               name="Gender"
+               Value="Male"
+          >
+          <label for="Male">Male</label>
+          <br>
+          <input
+               type="radio"
+               id="Female"
+               name="Gender"
+               Value="Female"
+          >
+          <label for="Female">Female</label>
+          <br>
+          <input
+               type="radio"
+               id="other"
+               name="Gender"
+               Value="Other"
+          >
+          <label for="Other">Other</label>
+          <br><br>
+          <label>Skills: </label>
+          <br>
+          <input
+               type="checkbox"
+               id="HTML"
+               name="skills"
+               value="HTML"
+          >
+          <label for="HTML">HTML</label>
+          <br>
+          <input
+               type="checkbox"
+               id="CSS"
+               name="skills"
+               value="CSS"
+          >
+          <label for="CSS">CSS</label>
+          <br>
+          <input
+               type="checkbox"
+               id="javascript"
+               name="skills"
+               value="javascript"
+          >
+          <label for="Javascript">Javascript</label>
+          <br><br>
+          <label for="course">Course:</label>
+          <br>
+          <select id="course" name="course">
+               <option>Select Course</option>
+               <option value="BCA">BCA</option>
+               <option value="Mtech">Mtech</option>
+               <option value="BBA">BBA</option>
+               <option value="Btech">Btech</option>
+               <option value="BA">BA</option>
+          </select>
+          <br><br>
+          <label for="Address">Address: </label>
+          <br>
+          <textarea
+          id="address"
+          name="Address
+          placeholder="Enter your address"
+          rows="6"
+          cols="50"
+          ></textarea>
+          <br><br>
+          <button for="Submit">
+                    Submit
+               </button>
+          <button type="reset">Reset</button>
+          </form>
+     </section>
+     <section>
+          <h2>Media Tags</h2>
+          <audio controls autoplay muted loop>
+               <source src="/Users/ansheeagarwal/Downloads/WhatsApp Audio 2026-09-17 at 15.19.05.opus" >
+          </audio>
+          <br>
+          <video controls autoplay muted loop>
+               <source src="/Users/ansheeagarwal/Downloads/WhatsApp GIF 2026-09-17 at 15.30.58.gif" >
+               Video file
+          </video>
+          <br>
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/HcOc7P5BMi4?si=Dy1vBWnFiTdkZVm3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <br>
+          <iframe width=500 height="300" src="https://maps.app.goo.gl/AaqmbyncJ6JBEQMx8"></iframe>
+          <br>
+          <figure>
+             <img
+          </figure>
+     </section>
+     <div class="box-model">
+          <p>This is the content 1</p>
+     </div>
+     <div class="box-model">
+          <p>This is the content 2</p>
+     </div>
+     <div class="sapn-container">
+     <span>
+          content 1
+     </span>
+     <span>
+          content 2
+     </span>
+     </div>
+      <div class="button">
+          <button>submit</button>
+          <button>reset</button>
+
+      </div>
+     <br><br><br>
+     <footer style="color: bluevoilet">
+          <p>company@gmail.com</p>
+     </footer>
+     </body>
+        
+</html>
+

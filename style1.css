@@ -1,0 +1,129 @@
+.block-container{
+    border: 1px solid black;
+    margin: 20px;
+    margin-bottom: 60px;
+    padding:20px;
+    display: block;
+}
+span{
+    border:1px solid black;
+    margin: 20px;
+    padding:40px;
+    /*height and width wouldn't make any difference in it*/
+    height: 50px;
+    width:300px;
+    display:inline-block;
+}
+header{
+    background-color: antiquewhite;
+}
+.relative-block{
+    border: 1px solid black;
+    margin: 20px;
+    height: 200px;
+    width:400px;
+    top:40px;
+    left:40px;
+    position:relative;
+}
+.absolute-block{
+    border:1px olid black;
+    width:200px;
+    height:60px;
+    position: relative;
+    top:40px;
+    left:40px;
+    
+}
+.flex-item{
+    background-color: lightblue;
+    color: #000;
+    padding: 30px;
+    border: 1px solid black;
+    width: 30%;
+}
+.flex-container{
+    display:flex;
+    /*for direction*/
+    flex-direction: row;
+    /*allow for next line*/
+    flex-wrap: wrap;
+    /*provide the gap between box*/
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    background-color: #ccc;
+}
+.grid-item{
+    background-color: orange;
+    color: white;
+    padding: 20px;
+    border: 1px solid black;
+}
+.grid container{
+    background-color: green;
+    color: white;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+button{
+    padding:10px 20px;
+    background-color: skyblue;
+    border: 1px solid #000;
+    margin: 20px;
+
+
+}
+button:active{
+    background-color: blueviolet;
+}
+li:first-child{
+    color: blue;
+}
+li:nth-child{
+    color:yellow:
+}
+li:checked{
+    accent-color:red;
+}
+input:checked+label{
+    color: red;
+}
+p::before{
+    content:"*";
+    color: red;
+}
+p::after{
+    content: "*";
+    color: red;
+}
+h1::first-letter{
+    color: blue;
+
+}
+h2::first-line{
+    color:blueviolet;
+}
+h3::selection{
+    color: yellow;
+}
+p{
+    color: var(--primary-color);
+}
+.box-ope{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border: 1px solid #000;
+    /* transform: translate(50px,20px);
+    /*(horizontally,vertically*/
+    /* transform: rotate(20deg);
+    transform: scale(1.5); */
+    /* transform: skew(20deg); */ 
+    transition: transform 900-ms ease-in 200ms;
+}
+.box-ope:hover{
+    transform: translateX(50px);
+}
